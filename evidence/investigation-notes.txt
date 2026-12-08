@@ -1,0 +1,15 @@
+Both experiments are intentional mutations of temporary source copies. The final
+source was used as the repaired version. Run tests/investigate.sh to reproduce.
+Each repair.patch shows the failing source (-) and repaired source (+) in context.
+
+Permit investigation. On the capacity-one tiny case, removing the empty-permit
+post lets a consumer remove the first record, but no producer can reserve the
+freed slot. Consumers eventually wait for more work while main waits for producers.
+The bounded run expired after three seconds. Restoring the post after unlock
+allowed all twelve jobs to finish; see permit/repaired-check.txt in investigations/.
+
+Result investigation. Adding one to each result leaves the FIFO and shutdown
+working, so the public CV run still finishes. The checker identifies a wrong DONE
+value because its calculation uses the saved configuration and job ID. Removing
+the extra one restores the correct sum of 3852. Compare the mutant verdict with
+the repaired verdict in investigations/result/.

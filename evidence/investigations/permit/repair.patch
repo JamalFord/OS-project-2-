@@ -1,0 +1,10 @@
+--- intentional-mutant.c
++++ src/queue.c
+@@ -75,6 +75,7 @@
+     record(q, job > 0 ? DEQ : STOP_GET, actor, job, 0);
+     if (!q->sem_mode) check_thread(pthread_cond_signal(&q->not_full), "signal space");
+     check_thread(pthread_mutex_unlock(&q->lock), "unlock get");
++    if (q->sem_mode && sem_post(q->empty)) fail("post empty");
+     return job;
+ }
+ 

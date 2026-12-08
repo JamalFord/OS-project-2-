@@ -1,0 +1,11 @@
+--- intentional-mutant.c
++++ src/queue.c
+@@ -98,7 +98,7 @@
+             struct timespec delay = {0, units * q->cfg.delay_ms * 1000000L};
+             while (nanosleep(&delay, &delay)) if (errno != EINTR) fail("nanosleep");
+         }
+-        int result = ((37*j + 11*q->cfg.seed) % 1000) * units + j + 1;
++        int result = ((37*j + 11*q->cfg.seed) % 1000) * units + j;
+         check_thread(pthread_mutex_lock(&q->lock), "lock completion");
+         q->completed++;
+         q->sum += result;

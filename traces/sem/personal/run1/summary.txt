@@ -1,0 +1,7 @@
+jobs=127
+produced=127
+dequeued=127
+completed=127
+result_sum=193339
+max_occupancy=4
+elapsed_ms=110.119

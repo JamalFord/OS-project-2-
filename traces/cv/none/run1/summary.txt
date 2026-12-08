@@ -1,0 +1,7 @@
+jobs=0
+produced=0
+dequeued=0
+completed=0
+result_sum=0
+max_occupancy=1
+elapsed_ms=0.270

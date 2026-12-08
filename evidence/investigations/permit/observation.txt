@@ -1,0 +1,1 @@
+SIGALRM after 3 seconds; no completed summary or trace.
