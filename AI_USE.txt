@@ -1,0 +1,29 @@
+1. AI Tools used
+- ChatGPT
+
+2. Scope and Purpose of AI assistance
+AI tools were used strictly as a learning and troubleshooting aid during the development of this project. Specifically AI was used for: 
+
+- Conceptual Explanations:
+
+  - Clarifying operating systems and concurrency concepts, including mutexes, condition variables, counting semaphores, atomic operations, and memory/synchronization invariants.
+
+  - Understanding the differences between condition-variable-based and semaphore-based bounded FIFO queue synchronization, as well as safe shutdown patterns (such as STOP sentinel records).
+
+  - Reviewing theoretical reasons behind race conditions, lost updates, and potential deadlocks.
+
+
+
+- Debugging Assistance:
+
+  - Interpreting compiler warnings, runtime errors, and unexpected thread behaviors encountered during testing.
+
+  - Assisting in diagnosing synchronization bugs, trace checker mismatches, and edge-case failures (e.g., handling zero jobs or mismatched producer/consumer counts).
+
+  - Talking through hypotheses and verifying potential fixes during debugging investigations.
+
+
+
+3. Independent Work Statement
+
+All final source code, configuration files, test executions, raw event traces, debugging evidence, and the project report were independently implemented, executed, verified, and written by me. No traces, outputs, or timestamps were fabricated, and I take full responsibility for understanding and defending all submitted work.
