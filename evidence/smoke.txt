@@ -1,0 +1,3 @@
+Worker 0 finished
+Worker 1 finished
+Main joined both workers
